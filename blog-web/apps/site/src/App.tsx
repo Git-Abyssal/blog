@@ -79,6 +79,16 @@ function App() {
                     </Suspense>
                   </ErrorBoundary>
                 </main>
+                <footer className="mt-12 border-t border-slate-200/70 py-6 text-center text-xs text-slate-500 dark:border-slate-800/80 dark:text-slate-400">
+                  <a
+                    href="https://beian.miit.gov.cn/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="transition-colors hover:text-slate-800 dark:hover:text-slate-200"
+                  >
+                    浙ICP备2026057925号-1
+                  </a>
+                </footer>
               </div>
             </Router>
           </DarkModeProvider>

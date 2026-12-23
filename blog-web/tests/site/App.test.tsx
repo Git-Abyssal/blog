@@ -37,6 +37,7 @@ describe('App', () => {
     render(<App />)
 
     expect(await screen.findByRole('navigation', { name: '文章分类' })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: '浙ICP备2026057925号-1' })).toHaveAttribute('href', 'https://beian.miit.gov.cn/')
     await waitFor(() => expect(screen.queryByText('出错了')).not.toBeInTheDocument())
   })
 
